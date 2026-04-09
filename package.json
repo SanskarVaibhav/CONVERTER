@@ -1,0 +1,14 @@
+{
+  "name": "md-to-pptx-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert research-style markdown documents into structured PowerPoint decks.",
+  "scripts": {
+    "build": "node src/cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
